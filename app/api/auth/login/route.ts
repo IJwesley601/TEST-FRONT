@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 
-const API_URL = 'http://localhost:5678/webhook-test/auth/login';
+const API_URL = 'http://localhost:5678/webhook/auth/login';
 
 export async function POST(request: NextRequest) {
   try {

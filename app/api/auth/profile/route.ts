@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 
-const API_URL = 'http://localhost:5678/webhook-test/auth/update-profile';
+const API_URL = 'http://localhost:5678/webhook/auth/update-profile';
 
 export async function GET(request: NextRequest) {
     try {
@@ -13,7 +13,7 @@ export async function GET(request: NextRequest) {
         }
 
         // Unified: both Major and Nurse use the same endpoint
-        const targetUrl = `http://localhost:5678/webhook-test/get-infirmier-by-id/infirmiers/${id}`;
+        const targetUrl = `http://localhost:5678/webhook/get-infirmier-by-id/infirmiers/${id}`;
 
         console.log(`[API GET Profile] Fetching for role: ${role}, URL: ${targetUrl}`);
 
